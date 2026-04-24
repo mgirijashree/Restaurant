@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+        rel="stylesheet">
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!--Bootstrap Icons-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!--  Tailwind CSS  -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!--Style CSS-->
+    <link rel="stylesheet" href="./Assets/css/style.css">
+    <!--Google fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+    <title>Restaurant</title>
+</head>
+
+<body>
+    <div class="overall ">
+
+
+        <!--Top Bar-->
+        <div class="bg-gray-100 text-center py-2">
+            Subscribe to our newsletter-
+            <span class="font-bold">mykitchen@gmail.com</span>
+        </div>
+
+
+        <!--Nav Bar-->
+
+        <div class="flex items-center justify-between px-6 py-3 ">
+            <div>
+                <a href="index.html"><img src="./Assets/images/logo.png" alt="logoimg">
+                </a>
+            </div>
+            <div class="relative flex items-center">
+                <input type="search text" placeholder="Search       "
+                    class="w-full bg-transparent border-b-2 border-[#D11619] py-3 focus:outline-none text-[#D11619] placeholder:text-[#D11619]/70">
+                <button class="absolute right-0 bottom-3 text-[#D11619] text-xl">
+                    <i class="bi bi-arrow-up-right-circle-fill"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="border border-grey-100"></div>
+
+
+       
+
+        <nav class="flex items-center justify-left gap-8 font-bold px-6 py-3 uppercase">
+
+            <a href="index.html" class=" navbarlink">Home</a>
+            <a href="recipes.html" class="text-[#D11619] navbarlink">Recipes</a>
+            <a href="blog.html" class="navbarlink">Blog</a>
+            <a href="aboutus.html" class="navbarlink">About me</a>
+        </nav>
+
+        <div class="border border-grey-100"></div>
+
+
+ <!--Heading-->
+
+        <h2 class="font-bold text-2xl text-center mt-10">Recipe Index</h2>
+
+
+        <!--categories-->
+  <div class="max-w-7xl mx-auto px-4 py-10">
+    <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4"><div class="group cursor-pointer bg-white rounded-2xl overflow-hidden transition-shadow duration-300">
+        <div class="group cursor-pointer">
+            <div class="w-24 h-24 bg-gray-100 rounded-full flex items-center justify-center mx-auto transition-transform duration-300 group-hover:scale-105 group-hover:bg-gray-200">
+                <a href="brownie.html">
+                    <img src="./Assets/images/healthy baking icon.png" 
+                         alt="Category Icon" 
+                         class="h-24 w-24 object-contain transition-transform duration-500 group-hover:rotate-12">
+                </a>
+            </div>
+
+            <div class="mt-4 text-center">
+                <h3 class="text-lg font-bold text-gray-800 group-hover:text-[#D11619] transition-colors leading-tight">
+                    Healthy Baking
+                </h3>
+            </div>
+        </div>
+    
+    </div>
+
+    <div class="group cursor-pointer">
+        <div
+            class="w-24 h-24 bg-gray-100 rounded-full flex items-center justify-center mx-auto transition-transform duration-300 group-hover:scale-105 group-hover:bg-gray-200">
+            <a href="brownie.html">
+                <img src="./Assets/images/no bake icon.png" alt="Category Icon"
+                    class="h-12 w-12 object-contain transition-transform duration-500 group-hover:rotate-12">
+            </a>
+        </div>
+    
+        <div class="mt-4 text-center">
+            <h3 class="text-lg font-bold text-gray-800 group-hover:text-[#D11619] transition-colors leading-tight">
+                No-bake<br>Dessert
+            </h3>
+        </div>
+    </div>
+
+    <div class="group cursor-pointer">
+        <div
+            class="w-24 h-24 bg-gray-100 rounded-full flex items-center justify-center mx-auto transition-transform duration-300 group-hover:scale-105 group-hover:bg-gray-200">
+            <a href="brownie.html">
+                <img src="./Assets/images/protein icon.png" alt="Category Icon"
+                    class="h-12 w-12 object-contain transition-transform duration-500 group-hover:rotate-12">
+            </a>
+        </div>
+    
+        <div class="mt-4 text-center">
+            <h3 class="text-lg font-bold text-gray-800 group-hover:text-[#D11619] transition-colors leading-tight">
+                Protein Packed
+            </h3>
+        </div>
+    </div>
+   
+    <div class="group cursor-pointer">
+        <div
+            class="w-24 h-24 bg-gray-100 rounded-full flex items-center justify-center mx-auto transition-transform duration-300 group-hover:scale-105 group-hover:bg-gray-200">
+            <a href="brownie.html">
+                <img src="./Assets/images/5 minute icon.png" alt="Category Icon"
+                    class="h-12 w-12 object-contain transition-transform duration-500 group-hover:rotate-12">
+            </a>
+        </div>
+    
+        <div class="mt-4 text-center">
+            <h3 class="text-lg font-bold text-gray-800 group-hover:text-[#D11619] transition-colors leading-tight">
+                5-Minute Recipe
+            </h3>
+        </div>
+    </div>
+        
+  <div class="group cursor-pointer">
+        <div
+            class="w-24 h-24 bg-gray-100 rounded-full flex items-center justify-center mx-auto transition-transform duration-300 group-hover:scale-105 group-hover:bg-gray-200">
+            <a href="brownie.html">
+                <img src="./Assets/images/_ 5 icon.png" alt="Category Icon"
+                    class="h-12 w-12 object-contain transition-transform duration-500 group-hover:rotate-12">
+            </a>
+        </div>
+    
+        <div class="mt-4 text-center">
+            <h3 class="text-lg font-bold text-gray-800 group-hover:text-[#D11619] transition-colors leading-tight">
+                5 Ingredients
+            </h3>
+        </div>
+    </div>
+
+    <div class="group cursor-pointer">
+        <div
+            class="w-24 h-24 bg-gray-100 rounded-full flex items-center justify-center mx-auto transition-transform duration-300 group-hover:scale-105 group-hover:bg-gray-200">
+            <a href="brownie.html">
+                <img src="./Assets/images/vegan icon.png" alt="Category Icon"
+                    class="h-12 w-12 object-contain transition-transform duration-500 group-hover:rotate-12">
+            </a>
+        </div>
+    
+        <div class="mt-4 text-center">
+            <h3 class="text-lg font-bold text-gray-800 group-hover:text-[#D11619] transition-colors leading-tight">
+                Vegan Special
+            </h3>
+        </div>
+    </div>
+   
+
+    
+</div>
+
+
+
+<!--Filter Section-->
+<div class="flex flex-wrap px-6 py-10">
+
+    <section class="w-full lg:w-1/3 pr-8">
+        <div class="mb-10">
+            <h3 class="text-xl font-bold mb-6 mt-5">Filter by Lifestyle</h3>
+            <ul class="space-y-4">
+                <li class="flex items-center gap-3">
+                    <input type="checkbox" class="w-5 h-5 border-[#D11619] rounded accent-[#D11619]">
+                    <span class="text-lg font-medium">Vegan (15)</span>
+                </li>
+  <li class="flex items-center gap-3">
+                            <input type="checkbox" class="w-5 h-5 border-[#D11619] rounded accent-[#D11619]">
+                            <span class="text-lg font-medium">Dairy-free (20)</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <input type="checkbox" class="w-5 h-5 border-[#D11619] rounded accent-[#D11619]">
+                            <span class="text-lg font-medium">Gluten-free (14)</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <input type="checkbox" class="w-5 h-5 border-[#D11619] rounded accent-[#D11619]">
+                            <span class="text-lg font-medium">Nut-free (12)</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <input type="checkbox" class="w-5 h-5 border-[#D11619] rounded accent-[#D11619]">
+                            <span class="text-lg font-medium">Refined Sugar-free (27)</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <input type="checkbox" class="w-5 h-5 border-[#D11619] rounded accent-[#D11619]">
+                            <span class="text-lg font-medium">Egg-free (13)</span>
+                        </li>
+                </ul>
+        </div>
+
+        <div>
+            <h3 class="text-xl font-bold mb-6">Filter by Meal Time</h3>
+            <ul class="space-y-4">
+                <li class="flex items-center gap-3">
+                    <input type="checkbox" class="w-5 h-5 border-[#D11619] rounded accent-[#D11619]">
+                    <span class="text-lg font-medium">Breakfast (15)</span>                    
+                </li>
+<li class="flex items-center gap-3">
+                        <input type="checkbox" class="w-5 h-5 border-[#D11619] rounded accent-[#D11619]">
+                        <span class="text-lg font-medium">Meal-prep(20)</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <input type="checkbox" class="w-5 h-5 border-[#D11619] rounded accent-[#D11619]">
+                        <span class="text-lg font-medium">Quick Dinners (14)</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <input type="checkbox" class="w-5 h-5 border-[#D11619] rounded accent-[#D11619]">
+                        <span class="text-lg font-medium">Smoothies & Juices (12)</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <input type="checkbox" class="w-5 h-5 border-[#D11619] rounded accent-[#D11619]">
+                        <span class="text-lg font-medium">Healthy Snacks (27)</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <input type="checkbox" class="w-5 h-5 border-[#D11619] rounded accent-[#D11619]">
+                        <span class="text-lg font-medium">Baking-recipes (13)</span>
+                    </li>
+
+                </ul>
+        </div>
+    </section>
+<!--Product Cards-->
+    <div class="w-full lg:w-2/3">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="group cursor-pointer bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300">
+                <div class="h-64 overflow-hidden">
+                   <a href="brownie.html">
+                    <img src="./Assets/images/recipe index 1.png" alt="Product" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                   </a>
+                </div>
+                <div class="p-4 text-center">
+                    <h3 class="text-lg font-bold text-gray-800 group-hover:text-[#D11619]">High Protein Chocolate Mousse</h3>
+                </div>
+            </div>
+             <div
+                        class="group cursor-pointer bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300">
+                        <div class="h-64 overflow-hidden">
+                            <a href="lasagna.html">
+                                <img src="./Assets/images/recipe index 2.png" alt="Product"
+                                class="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-110">
+                            </a>
+                        </div>
+                        <div class="p-4 text-center">
+                            <h3 class="text-lg font-bold text-gray-800 group-hover:text-[#D11619] transition-colors">
+                                One Pot LAsagna</h3>
+                        </div>
+                    </div>
+
+                    <div
+                        class="group cursor-pointer bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300">
+                        <div class="h-64 overflow-hidden">
+                            <a href="mutton.html">
+                            <img src="./Assets/images/recipe index 3.png" alt="Product"
+                                class="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-110">
+                            </a>
+                        </div>
+                        <div class="p-4 text-center">
+                            <h3 class="text-lg font-bold text-gray-800 group-hover:text-[#D11619] transition-colors">Big
+                                mac
+                                lamb
+                                chops
+                                and veggies</h3>
+                        </div>
+                    </div>
+
+                    <div
+                        class="group cursor-pointer bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300">
+                        <div class="h-64 overflow-hidden">
+                            <a href="apple.html">
+                            <img src="./Assets/images/recipe index 4.png" alt="Product"
+                                class="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-110">
+                            </a>
+                        </div>
+                        <div class="p-4 text-center">
+                            <h3 class="text-lg font-bold text-gray-800 group-hover:text-[#D11619] transition-colors">
+                                Healthy
+                                Apple
+                                Crumble
+                            </h3>
+                        </div>
+                    </div>
+
+                    <div
+                        class="group cursor-pointer bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300">
+                        <div class="h-64 overflow-hidden">
+                            <a href="lasagna.html">
+                            <img src="./Assets/images/recipe index 5.png" alt="Product"
+                                class="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-110">
+                                </a>
+                                                    </div>
+                        <div class="p-4 text-center">
+                            <h3 class="text-lg font-bold text-gray-800 group-hover:text-[#D11619] transition-colors">
+                               One Pot Lasagna
+                            </h3>
+                        </div>
+                    </div>
+
+                    <div
+                        class="group cursor-pointer bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300">
+                        <div class="h-64 overflow-hidden">
+                            <a href="starters.html"><img src="./Assets/images/recipe index 8.png" alt="Product"
+                                class="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-110">
+                            </a>
+                        </div>
+                        <div class="p-4 text-center">
+                            <h3 class="text-lg font-bold text-gray-800 group-hover:text-[#D11619] transition-colors">
+                                Shrimp and chicken fried rice
+                            </h3>
+                        </div>
+                    </div>
+
+                    <div
+                        class="group cursor-pointer bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300">
+                        <div class="h-64 overflow-hidden">
+                            <a href="brownie.html">
+                            <img src="./Assets/images/recipe index 6.png" alt="Product"
+                                class="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-110">
+                            </a>
+                        </div>
+                        <div class="p-4 text-center">
+                            <h3 class="text-lg font-bold text-gray-800 group-hover:text-[#D11619] transition-colors">
+                                Fudgy cherry brownies
+                            </h3>
+                        </div>
+                    </div>
+
+                    <div
+                        class="group cursor-pointer bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300">
+                        <div class="h-64 overflow-hidden">
+                            <a href="starters.html">
+                            <img src="./Assets/images/recipe index 7.png" alt="Product"
+                                class="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-110">
+                            </a>
+                        </div>
+                        <div class="p-4 text-center">
+                            <h3 class="text-lg font-bold text-gray-800 group-hover:text-[#D11619] transition-colors">
+                                Sushi Burritos
+                            </h3>
+                        </div>
+                    </div>
+
+                    <div
+                        class="group cursor-pointer bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300">
+                        <div class="h-64 overflow-hidden">
+                            <a href="mutton.html">
+                            <img src="./Assets/images/recipe index 9.png" alt="Product"
+                                class="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-110">
+                            </a>
+                        </div>
+                        <div class="p-4 text-center">
+                            <h3 class="text-lg font-bold text-gray-800 group-hover:text-[#D11619] transition-colors">
+                            One Pot Mutton flavoured rice
+                            </h3>
+                        </div>
+                    </div>
+
+            </div>
+            <h2 class="mt-10 font-extrabold text-center text-2xl">
+    <span class="text-[#D11619] underline">1</span> 
+    2 3
+</h2>
+    </div>
+
+</div> 
+
+
+
+
+
+
+
+
+
+
+        <!--footer-->
+        <footer class="w-full py-12 flex flex-col items-center justify-center text-center">
+
+            <div class="mb-6">
+                <img src="./Assets/images/logo.png" alt="logoimg" class="mx-auto">
+            </div>
+
+            <p class="text-xl md:text-2xl font-semibold leading-tight max-w-md">
+                Healthy recipes for busy people
+            </p>
+
+            <div class="my-6">
+                <img src="./Assets/images/social media links.png" alt="socialmedia" class="mx-auto">
+            </div>
+
+            <div class="relative flex items-center w-full max-w-md px-4 mt-6">
+                <input type="email" placeholder="Enter your email address"
+                    class=" w-full bg-transparent border-b-2 border-[gray-400] py-3 focus:outline-none text-[#D11619] placeholder:text-[#D11619]/70 text-center">
+
+                <button class="absolute right-4 bottom-3 text-[#D11619] text-xl">
+                    <i class="bi bi-arrow-up-right-circle-fill"></i>
+                </button>
+            </div>
+
+            <p class="text-sm md:text-base font-semibold leading-tight mt-6 ">
+                Be informed about the latest recipes and workshops
+            </p>
+
+
+            <div class="w-full border-t border-gray-100 mt-10">
+                <div class="w-[85%] mx-auto font-semibold flex justify-between items-center">
+
+                    <div>
+                        <a href="privacypolicy.html"
+                            class="text-sm md:text-base text-gray-800 hover:text-[#D11619] transition-colors">
+                            Privacy Policy
+                        </a>
+                    </div>
+
+                    <div>
+                        <p class="text-sm md:text-base text-gray-800 uppercase tracking-wider">
+                            2026 My Kitchen. All Rights Reserved.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+        </footer>
+
+
+
+
+
+    </div>
+    <script src="https://cdn.tailwindcss.com"></script>
+</body>
+
+</html>

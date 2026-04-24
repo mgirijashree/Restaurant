@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+        rel="stylesheet">
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!--Bootstrap Icons-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!--  Tailwind CSS  -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!--Style CSS-->
+    <link rel="stylesheet" href="./Assets/css/style.css">
+    <!--Google fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+    <title>Restaurant</title>
+</head>
+
+<body>
+    <div class="overall ">
+
+
+        <!--Top Bar-->
+        <div class="bg-gray-100 text-center py-2">
+            Subscribe to our newsletter-
+            <span class="font-bold">mykitchen@gmail.com</span>
+        </div>
+
+
+        <!--Nav Bar-->
+
+        <div class="flex items-center justify-between px-6 py-3 ">
+            <div>
+                <a href="index.html"><img src="./Assets/images/logo.png" alt="logoimg">
+                </a>
+            </div>
+            <div class="relative flex items-center">
+                <input type="search text" placeholder="Search       "
+                    class="w-full bg-transparent border-b-2 border-[#D11619] py-3 focus:outline-none text-[#D11619] placeholder:text-[#D11619]/70">
+                <button class="absolute right-0 bottom-3 text-[#D11619] text-xl">
+                    <i class="bi bi-arrow-up-right-circle-fill"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="border border-grey-100"></div>
+
+        <nav class="flex items-center justify-left gap-8 font-bold px-6 py-3 uppercase">
+
+            <a href="index.html" class=" navbarlink">Home</a>
+            <a href="recipes.html" class=" navbarlink">Recipes</a>
+            <a href="blog.html" class="text-[#D11619] navbarlink">Blog</a>
+            <a href="aboutus.html" class="navbarlink">About Me</a>
+        </nav>
+
+        <div class="border border-grey-100"></div>
+
+
+        <h1 class="text-center  font-bold text-3xl mt-4">The ultimate guide to meal prep</h1>
+
+        <p class="text-center  font-semibold text-2xl mt-4">To meal prep effectively, start by planning your meals for
+            the week, then create a
+            grocery list based on those plans. Prep ingredients in advance and consider
+            choosing recipes with overlapping ingredients for efficiency. Portion your meals
+            accurately and store them in suitable containers. </p>
+
+        <div class="mt-5 flex justify-center items-center">
+            <img src="./Assets/images/blog header image.png" alt="blog header">
+        </div>
+
+        <h1 class="text-center  font-bold text-3xl mt-5">Detailed Recipes:</h1>
+
+        <div class="text-center w-[70%] mx-auto mb-5">
+            <h3 class="underline font-bold text-2xl mb-1 mt-3">1.Plan Your Meals </h3>
+            <p class="text-center  font-semibold text-3xl mt-1">
+            <ul class="list-disc list-inside  font-semibold text-lg md:text-xl text-gray-800 leading-relaxed">
+                <li> Determine which meals you want to prep, focusing on meals you typically eat out or skip</li>
+                <li>Consider a meal rotation to avoid food boredom and keep things interesting</li>
+                <li>Start small by prepping for a few days initially, gradually increasing the number of days as you
+                    become more comfortable. </li>
+            </ul>
+            </p>
+
+        </div>
+
+        <div class="text-center w-[70%] mx-auto">
+            <h3 class="underline font-bold text-2xl mb-1 mt-3">2. Create a Grocery List </h3>
+            <p class="text-center  font-semibold text-3xl mt-1">
+            <ul class="list-disc list-inside  font-semibold text-lg md:text-xl text-gray-800 leading-relaxed">
+                <li>List all ingredients needed for your planned meals, organized by store
+                    sections for efficiency. </li>
+                <li>Check your pantry and freezer for existing items before shopping to
+                    minimize waste and save money.</li>
+                <li> Consider buying a mix of fresh, frozen, and shelf-stable items.</li>
+
+            </ul>
+            </p>
+
+        </div>
+
+
+        <!--4 images-->
+        <div class="w-full py-10">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mx-auto px-4 md:px-10">
+
+                <div class="aspect-square overflow-hidden rounded-lg shadow-sm group">
+                    <img src="./Assets/images/blog page 1.png" alt="Gallery 1"
+                        class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                </div>
+
+                <div class="aspect-square overflow-hidden rounded-lg shadow-sm group">
+                    <img src="./Assets/images/blog page 2.png" alt="Gallery 2"
+                        class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                </div>
+
+                <div class="aspect-square overflow-hidden rounded-lg shadow-sm group">
+                    <img src="./Assets/images/blog page 3.png" alt="Gallery 3"
+                        class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                </div>
+
+                <div class="aspect-square overflow-hidden rounded-lg shadow-sm group">
+                    <img src="./Assets/images/blog page 4.png" alt="Gallery 4"
+                        class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                </div>
+
+            </div>
+        </div>
+
+
+
+
+
+        <footer class="w-full py-12 flex flex-col items-center justify-center text-center">
+
+            <div class="mb-6">
+                <img src="./Assets/images/logo.png" alt="logoimg" class="mx-auto">
+            </div>
+
+            <p class="text-xl md:text-2xl font-semibold leading-tight max-w-md">
+                Healthy recipes for busy people
+            </p>
+
+            <div class="my-6">
+                <img src="./Assets/images/social media links.png" alt="socialmedia" class="mx-auto">
+            </div>
+
+            <div class="relative flex items-center w-full max-w-md px-4 mt-6">
+                <input type="email" placeholder="Enter your email address"
+                    class=" w-full bg-transparent border-b-2 border-[gray-400] py-3 focus:outline-none text-[#D11619] placeholder:text-[#D11619]/70 text-center">
+
+                <button class="absolute right-4 bottom-3 text-[#D11619] text-xl">
+                    <i class="bi bi-arrow-up-right-circle-fill"></i>
+                </button>
+            </div>
+
+            <p class="text-sm md:text-base font-semibold leading-tight mt-6 ">
+                Be informed about the latest recipes and workshops
+            </p>
+
+
+            <div class="w-full border-t border-gray-100 mt-10">
+                <div class="w-[85%] mx-auto font-semibold flex justify-between items-center">
+
+                    <div>
+                        <a href="privacypolicy.html"
+                            class="text-sm md:text-base text-gray-800 hover:text-[#D11619] transition-colors">
+                            Privacy Policy
+                        </a>
+                    </div>
+
+                    <div>
+                        <p class="text-sm md:text-base text-gray-800 uppercase tracking-wider">
+                            2026 My Kitchen. All Rights Reserved.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+        </footer>
+
+
+
+
+
+    </div>
+    <script src="https://cdn.tailwindcss.com"></script>
+</body>
+
+</html>

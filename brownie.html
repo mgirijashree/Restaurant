@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+        rel="stylesheet">
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!--Bootstrap Icons-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!--  Tailwind CSS  -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!--Style CSS-->
+    <link rel="stylesheet" href="./Assets/css/style.css">
+    <!--Google fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+    <title>Restaurant</title>
+</head>
+
+<body>
+    <div class="overall ">
+
+
+        <!--Top Bar-->
+        <div class="bg-gray-100 text-center py-2">
+            Subscribe to our newsletter-
+            <span class="font-bold">mykitchen@gmail.com</span>
+        </div>
+
+
+        <!--Nav Bar-->
+
+        <div class="flex items-center justify-between px-6 py-3 ">
+            <div>
+                <a href="index.html"><img src="./Assets/images/logo.png" alt="logoimg">
+                </a>
+            </div>
+            <div class="relative flex items-center">
+                <input type="search text" placeholder="Search       "
+                    class="w-full bg-transparent border-b-2 border-[#D11619] py-3 focus:outline-none text-[#D11619] placeholder:text-[#D11619]/70">
+                <button class="absolute right-0 bottom-3 text-[#D11619] text-xl">
+                    <i class="bi bi-arrow-up-right-circle-fill"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="border border-grey-100"></div>
+
+        <nav class="flex items-center justify-left gap-8 font-bold px-6 py-3 uppercase">
+
+            <a href="index.html" class=" navbarlink">Home</a>
+            <a href="recipes.html" class="text-[#D11619] navbarlink">Recipes</a>
+            <a href="blog.html" class="navbarlink">Blog</a>
+            <a href="aboutus.html" class="navbarlink">About me</a>
+        </nav>
+
+        <div class="border border-grey-100"></div>
+
+
+        <!--content-->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <h2 class="text-2xl md:text-3xl lg:text-4xl font-bold my-6 md:my-10 text-gray-900 leading-tight">
+                Fudgy Cherry Brownies
+            </h2>
+
+            <div class="flex flex-col sm:flex-row sm:items-center gap-4 md:gap-6 mb-8 pb-6 border-b lg:border-none">
+                <div class="flex items-center gap-4">
+                    <img src="./Assets/images/profile.png" alt="Tiffy"
+                        class="w-10 h-10 md:w-12 md:h-12 rounded-full object-cover">
+                    <div>
+                        <h4 class="font-bold text-gray-900 leading-tight">Tiffy</h4>
+                        <p class="text-xs md:text-sm text-gray-500">February 27, 2025</p>
+                    </div>
+                </div>
+
+                <div class="hidden sm:block h-10 w-[1px] bg-gray-300 mx-2"></div>
+
+                <div class="flex gap-6 text-[#D11619] text-xl">
+                    <i class="bi bi-facebook cursor-pointer hover:scale-110 transition-transform"></i>
+                    <i class="bi bi-instagram cursor-pointer hover:scale-110 transition-transform"></i>
+                    <i class="bi bi-youtube cursor-pointer hover:scale-110 transition-transform"></i>
+                </div>
+            </div>
+
+            <div class="flex flex-col lg:flex-row gap-10 lg:gap-16">
+
+                <div class="w-full lg:w-2/3 flex flex-col gap-6">
+
+                    <div class="rounded-2xl overflow-hidden shadow-sm group cursor-pointer">
+                        <img src="./Assets/images/recipe des 5.png" alt="Main Dish"
+                            class="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-110">
+                    </div>
+
+                    <div class="flex items-center gap-3 py-2">
+                        <div class="flex-grow border-t border-gray-200"></div>
+                        <div
+                            class="flex flex-wrap justify-center gap-4 md:gap-8 text-gray-500 font-medium whitespace-nowrap">
+                            <span class="flex items-center gap-2 text-xs md:text-sm">
+                                <i class="bi bi-alarm text-[#D11619]"></i> 30 Min
+                            </span>
+                            <span class="flex items-center gap-2 text-xs md:text-sm">
+                                <i class="bi bi-hourglass text-[#D11619]"></i> Super Easy
+                            </span>
+                            <span class="flex items-center gap-2 text-xs md:text-sm">
+                                <i class="bi bi-fork-knife text-[#D11619]"></i> 4 Persons
+                            </span>
+                        </div>
+                        <div class="flex-grow border-t border-gray-200"></div>
+                    </div>
+
+                    <div class="border-y border-gray-100 py-6">
+                        <p class="font-semibold text-base md:text-lg leading-relaxed text-gray-700">
+                            This hearty and easy stuffed shells with ground beef recipe is the perfect one
+                            pan meal that the whole family will love! Plus, it can be made ahead and
+                            frozen, so you have a delicious, make ahead meal ready for those busy nights
+                            when you don’t have time to cook
+                        </p>
+                    </div>
+
+                    <div class="space-y-6">
+                        <h3 class="text-xl font-bold underline decoration-[#D11619] underline-offset-8">Ingredients</h3>
+                        <ul
+                            class="list-disc list-inside space-y-3 font-semibold text-lg md:text-xl text-gray-800 leading-relaxed">
+                            <li>2 pieces chicken thighs</li>
+                            <li>200g ground meat</li>
+                            <li>5 whole eggs</li>
+                            <li>2 cups boiled potatoes peeled</li>
+                        </ul>
+
+                        <h3 class="text-xl font-bold underline decoration-[#D11619] underline-offset-8 mt-10">For
+                            Dressing:</h3>
+                        <ul
+                            class="list-disc list-inside space-y-3 font-semibold text-lg md:text-xl text-gray-800 leading-relaxed">
+                            <li>2 cups blueberries</li>
+                            <li>Fresh herbs (parsley/cilantro)</li>
+                            <li>300g Mayonnaise</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="w-full lg:w-1/3 space-y-10">
+                    <div>
+                        <h3 class="text-xl font-bold mb-6 border-b-2 border-[#D11619] pb-2 inline-block">Latest Recipes
+                        </h3>
+                        <div class="flex flex-col gap-6">
+                            <div class="flex items-center gap-4 group cursor-pointer">
+                                <div class="w-20 h-20 flex-shrink-0 rounded-lg overflow-hidden">
+                                    <img src="./Assets/images/latest recipe in des 1.png"
+                                        class="w-full h-full object-cover group-hover:scale-110 transition-transform">
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-800 group-hover:text-[#D11619] leading-tight">
+                                        Chickpea Salad</h4>
+                                    <p class="text-xs text-gray-400 mt-1">April 25, 2025</p>
+                                </div>
+                            </div>
+
+
+                            <div class="flex items-center gap-4 group cursor-pointer">
+                                <div class="w-20 h-20 flex-shrink-0 rounded-lg overflow-hidden">
+                                    <img src="./Assets/images/latest recipe in des2.png"
+                                        class="w-full h-full object-cover group-hover:scale-110 transition-transform">
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-800 group-hover:text-[#D11619] leading-tight">
+                                        Crispy Corn</h4>
+                                    <p class="text-xs text-gray-400 mt-1">May 7, 2025</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-4 group cursor-pointer">
+                                <div class="w-20 h-20 flex-shrink-0 rounded-lg overflow-hidden">
+                                    <img src="./Assets/images/latest recipe in des 3.png"
+                                        class="w-full h-full object-cover group-hover:scale-110 transition-transform">
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-800 group-hover:text-[#D11619] leading-tight">
+                                        BArley Soup</h4>
+                                    <p class="text-xs text-gray-400 mt-1">May 25, 2025</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-4 group cursor-pointer">
+                                <div class="w-20 h-20 flex-shrink-0 rounded-lg overflow-hidden">
+                                    <img src="./Assets/images/latest recipe in des 4.png"
+                                        class="w-full h-full object-cover group-hover:scale-110 transition-transform">
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-800 group-hover:text-[#D11619] leading-tight">
+                                        Mutton Roggan Josh</h4>
+                                    <p class="text-xs text-gray-400 mt-1">April 14, 2025</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-4 group cursor-pointer">
+                                <div class="w-20 h-20 flex-shrink-0 rounded-lg overflow-hidden">
+                                    <img src="./Assets/images/latest recipe in des 5.png"
+                                        class="w-full h-full object-cover group-hover:scale-110 transition-transform">
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-800 group-hover:text-[#D11619] leading-tight">
+                                        Hazel nut Cookies</h4>
+                                    <p class="text-xs text-gray-400 mt-1">May 25, 2025</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-4 group cursor-pointer">
+                                <div class="w-20 h-20 flex-shrink-0 rounded-lg overflow-hidden">
+                                    <img src="./Assets/images/latest recipe in des 6.png"
+                                        class="w-full h-full object-cover group-hover:scale-110 transition-transform">
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-800 group-hover:text-[#D11619] leading-tight">
+                                        Zucchini Salad</h4>
+                                    <p class="text-xs text-gray-400 mt-1">January 16, 2025</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class=" p-6 rounded-2xl flex flex-col items-center text-center gap-4">
+                        <img src="./Assets/images/logo.png" alt="logo" class="w-24">
+                        <p class="font-bold text-sm">Healthy recipes for busy people</p>
+                        <div class="relative w-full">
+                            <input type="email" placeholder="Enter Email address"
+                                class="w-full bg-transparent border-b border-gray-400 py-2 text-sm focus:outline-none">
+                            <button class="absolute right-0 bottom-2 text-[#D11619]"><i
+                                    class="bi bi-arrow-up-right-circle-fill"></i></button>
+                        </div>
+                        <p class="text-[10px] ">*Be informed about workshops</p>
+                    </div>
+
+                    <div class="mt-20">
+                        <h2 class="text-lg md:text-xl text-center font-bold leading-tight px-4">
+                            Share your Meals On Instagram with <span class="text-[#D11619]">#mykitchen</span><br
+                                class="hidden md:block">
+                            & We Will Reward The Meal of The Month
+                        </h2>
+
+                        <div class="grid grid-cols-3 gap-4 py-10">
+                            <div class="aspect-square overflow-hidden rounded-xl shadow-sm group">
+                                <img src="./Assets/images/insta 1.png"
+                                    class="w-full h-full object-cover transition-all group-hover:scale-110">
+                            </div>
+                            <div class="aspect-square overflow-hidden rounded-xl shadow-sm group">
+                                <img src="./Assets/images/insta 2.png"
+                                    class="w-full h-full object-cover transition-all group-hover:scale-110">
+                            </div>
+                            <div class="aspect-square overflow-hidden rounded-xl shadow-sm group">
+                                <img src="./Assets/images/insta 3.png"
+                                    class="w-full h-full object-cover transition-all group-hover:scale-110">
+                            </div>
+                            <div class="aspect-square overflow-hidden rounded-xl shadow-sm group">
+                                <img src="./Assets/images/insta 4.png"
+                                    class="w-full h-full object-cover transition-all group-hover:scale-110">
+                            </div>
+                            <div class="aspect-square overflow-hidden rounded-xl shadow-sm group">
+                                <img src="./Assets/images/insta 5.png"
+                                    class="w-full h-full object-cover transition-all group-hover:scale-110">
+                            </div>
+                            <div class="aspect-square overflow-hidden rounded-xl shadow-sm group">
+                                <img src="./Assets/images/insta 1.png"
+                                    class="w-full h-full object-cover transition-all group-hover:scale-110">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="flex flex-col lg:flex-row gap-10 lg:gap-16">
+
+            <div class="w-full lg:w-2/3 flex flex-col gap-6">
+
+                <div class="flex-grow border-t border-gray-400"></div>
+
+
+                <table class="w-full border-collapse leading-tight bg-gray-200">
+                    <thead>
+                        <tr class="text-left">
+                            <th class="w-1/4 font-bold">Nutrition Information</th>
+                            <th class="w-[18.75%]  font-semibold">200g</th>
+                            <th class="w-[18.75%] font-semibold">100g</th>
+                            <th class="w-[18.75%] font-semibold">146g</th>
+                            <th class="w-[18.75%]  font-semibold">436g</th>
+                            <th class="w-[18.75%]  font-semibold">24g</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td></td>
+                            <td>Fat</td>
+                            <td>Protein</td>
+                            <td>Sugar</td>
+                            <td>Calories</td>
+                            <td>Carbs</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="flex-grow border-t border-gray-400"></div>
+
+                <h3 class="text-xl font-bold underline decoration-[#D11619] underline-offset-8">Directions:</h3>
+
+                <div class="max-w-4xl mx-auto p-6 flex gap-6 items-start">
+                    <div
+                        class="flex-shrink-0 w-10 h-10 md:w-12 md:h-12 bg-[#D11619] text-white rounded-full flex items-center justify-center font-bold text-lg md:text-xl shadow-sm">
+                        1
+                    </div>
+
+                    <div class="flex flex-col gap-4">
+                        <h3 class="text-xl md:text-2xl font-bold text-gray-900 pt-1 md:pt-2">
+                            Make the barbecue sauce:
+                        </h3>
+
+                        <p class="leading-relaxed text-sm md:text-base lg:text-lg text-gray-700">
+                            In a medium saucepan, mix the tomato ketchup, brown sugar, apple cider vinegar, soy sauce,
+                            and Worcestershire sauce. Stir until the brown sugar is fully dissolved and the mixture is
+                            smooth...
+                        </p>
+
+                        <div class="flex gap-4 mt-2">
+                            <div
+                                class="group relative w-1/2 max-w-[200px] aspect-square overflow-hidden rounded-lg shadow-md cursor-pointer">
+                                <img src="./Assets/images/recipe des directn 1.png" alt="Stirring sauce"
+                                    class="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-110">
+
+                                <div
+                                    class="absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                </div>
+                            </div>
+
+                            <div
+                                class="group relative w-1/2 max-w-[200px] aspect-square overflow-hidden rounded-lg shadow-md cursor-pointer">
+                                <img src="./Assets/images/recipe des directn 2.png" alt="Simmering sauce"
+                                    class="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-110">
+
+                                <div
+                                    class="absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="max-w-4xl mx-auto p-6 flex gap-6 items-start">
+                    <div
+                        class="flex-shrink-0 w-10 h-10 md:w-12 md:h-12 bg-[#D11619] text-white rounded-full flex items-center justify-center font-bold text-lg md:text-xl shadow-sm">
+                        2
+                    </div>
+
+                    <div class="flex flex-col gap-4">
+
+                        <h3 class="text-xl md:text-2xl font-bold text-gray-900 pt-1 md:pt-2">
+                            Cook the chicken (or substitute 2 cups if shredded cooking chicken):
+                        </h3>
+
+                        <p class=" leading-relaxed text-sm md:text-base lg:text-lg">
+                            In a medium saucepan, mix the tomato ketchup, brown sugar, apple
+                            cider vinegar, soy sauce, and Worcestershire sauce. Stir until the brown
+                            sugar is fully dissolved and the mixture is smooth.
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="max-w-4xl mx-auto p-6 flex gap-6 items-start">
+                    <div
+                        class="flex-shrink-0 w-10 h-10 md:w-12 md:h-12 bg-[#D11619] text-white rounded-full flex items-center justify-center font-bold text-lg md:text-xl shadow-sm">
+                        3
+                    </div>
+
+                    <div class="flex flex-col gap-4">
+                        <h3 class="text-xl md:text-2xl font-bold text-gray-900 pt-1 md:pt-2">
+                            Mix the chicken with the barbecue sauce:
+                        </h3>
+
+                        <p class="leading-relaxed text-sm md:text-base lg:text-lg text-gray-700">
+                            In a medium saucepan, mix the tomato ketchup, brown sugar, apple cider vinegar, soy sauce,
+                            and Worcestershire sauce.
+                        </p>
+
+                        <div class="flex gap-4 mt-2">
+
+                            <div
+                                class="group relative w-1/3 max-w-[200px] aspect-square overflow-hidden rounded-lg shadow-md cursor-pointer">
+                                <img src="./Assets/images/recipe des directn 3.png" alt="Stirring sauce"
+                                    class="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-110">
+                                <div
+                                    class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                </div>
+                            </div>
+
+                            <div
+                                class="group relative w-1/3 max-w-[200px] aspect-square overflow-hidden rounded-lg shadow-md cursor-pointer">
+                                <img src="./Assets/images/recipe des directn 4.png" alt="Simmering sauce"
+                                    class="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-110">
+                                <div
+                                    class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                </div>
+                            </div>
+
+                            <div
+                                class="group relative w-1/3 max-w-[200px] aspect-square overflow-hidden rounded-lg shadow-md cursor-pointer">
+                                <img src="./Assets/images/recipe des directn 5.png" alt="Finished sauce"
+                                    class="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-110">
+                                <div
+                                    class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <p class="leading-relaxed text-sm md:text-base lg:text-lg text-gray-700">
+                            Stir until the brown sugar is fully dissolved and the mixture is smooth.
+                        </p>
+                    </div>
+                </div>
+                </div>
+        </div>
+
+
+
+<!--Try out -->
+<div class="w-[85%] mx-auto py-12">
+
+    <div class="flex justify-between items-end mb-8">
+      <div>
+        <h2 class="text-3xl font-extrabold text-gray-900">Latest Recipes</h2>
+      </div>
+      <div class="text-right">
+        <a href="blog.html"><button
+          class="bg-[#D11619] text-white px-6 py-2 rounded-full font-bold hover:bg-black transition-colors duration-300 flex items-center gap-2">
+          View All <i class="bi bi-arrow-right"></i>
+        </button></a>
+      </div>
+    </div>
+
+    <div></div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+      <div
+        class="group cursor-pointer bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300">
+        <div class="h-64 overflow-hidden">
+          <a href="starters.html"><img src="./Assets/images/readers fav 1.png" alt="Product"
+            class="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-110"></a>
+        </div>
+        <div class="p-4 text-center">
+          <h3 class="text-lg font-bold text-gray-800 group-hover:text-[#D11619] transition-colors">Time Saving meal prep
+          </h3>
+        </div>
+      </div>
+
+      <div
+        class="group cursor-pointer bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300">
+        <div class="h-64 overflow-hidden">
+          <a href="lasagna.html"><img src="./Assets/images/readers fav 2.png" alt="Product"
+            class="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-110"></a>
+        </div>
+        <div class="p-4 text-center">
+          <h3 class="text-lg font-bold text-gray-800 group-hover:text-[#D11619] transition-colors">Toddler-friendly
+            foods</h3>
+        </div>
+      </div>
+
+      <div
+        class="group cursor-pointer bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300">
+        <div class="h-64 overflow-hidden">
+          <a href="mutton.html"><img src="./Assets/images/readers fav 3.png" alt="Product"
+            class="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-110"></a>
+        </div>
+        <div class="p-4 text-center">
+          <h3 class="text-lg font-bold text-gray-800 group-hover:text-[#D11619] transition-colors">10-must try vegan
+            recipes</h3>
+        </div>
+      </div>
+
+      <div
+        class="group cursor-pointer bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300">
+        <div class="h-64 overflow-hidden">
+          <a href="starters.html"><img src="./Assets/images/readers fav 4.png" alt="Product"
+            class="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-110"></a>
+        </div>
+        <div class="p-4 text-center">
+          <h3 class="text-lg font-bold text-gray-800 group-hover:text-[#D11619] transition-colors">Canning and
+            preserving methods</h3>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+
+
+
+
+
+                <footer class="w-full py-12 flex flex-col items-center justify-center text-center">
+
+                    <div class="mb-6">
+                        <img src="./Assets/images/logo.png" alt="logoimg" class="mx-auto">
+                    </div>
+
+                    <p class="text-xl md:text-2xl font-semibold leading-tight max-w-md">
+                        Healthy recipes for busy people
+                    </p>
+
+                    <div class="my-6">
+                        <img src="./Assets/images/social media links.png" alt="socialmedia" class="mx-auto">
+                    </div>
+
+                    <div class="relative flex items-center w-full max-w-md px-4 mt-6">
+                        <input type="email" placeholder="Enter your email address"
+                            class=" w-full bg-transparent border-b-2 border-[gray-400] py-3 focus:outline-none text-[#D11619] placeholder:text-[#D11619]/70 text-center">
+
+                        <button class="absolute right-4 bottom-3 text-[#D11619] text-xl">
+                            <i class="bi bi-arrow-up-right-circle-fill"></i>
+                        </button>
+                    </div>
+
+                    <p class="text-sm md:text-base font-semibold leading-tight mt-6 ">
+                        *Be informed about the latest recipes and workshops
+                    </p>
+
+
+                    <div class="w-full border-t border-gray-100 mt-10">
+                        <div class="w-[85%] mx-auto font-semibold flex justify-between items-center">
+
+                            <div>
+                                <a href="privacypolicy.html"
+                                    class="text-sm md:text-base text-gray-800 hover:text-[#D11619] transition-colors">
+                                    Privacy Policy
+                                </a>
+                            </div>
+
+                            <div>
+                                <p class="text-sm md:text-base text-gray-800 uppercase tracking-wider">
+                                    2026 My Kitchen. All Rights Reserved.
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </footer>
